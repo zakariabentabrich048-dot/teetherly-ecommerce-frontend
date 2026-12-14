@@ -59,6 +59,21 @@ teetherly-ecommerce-frontend/
 
 All application pages are linked using paths relative to the project or its script directory. This lets the site run from a local server or a repository subdirectory. If you previously ran the old folder layout and see missing cart images, clear the old `cart` and `wishlist` entries in browser local storage and add products again.
 
+## Browser tests
+
+Run the smoke test locally from the repository root:
+
+```bash
+npm install --no-save --package-lock=false playwright@1.51.1
+npx playwright install chromium
+```
+
+Start the local HTTP server as described above, then run `node tests/browser-smoke.mjs` in a separate terminal. GitHub Actions also runs this test automatically.
+
+## Static hosting
+
+The root `index.html` and project-relative asset URLs support GitHub Pages. Enable **Settings → Pages → Deploy from a branch → main → / (root)** to publish this academic demonstration. No backend, contact submission, or payment processing is provided.
+
 ## Scope and limitations
 
 This is an educational frontend prototype, not the live Teetherly WooCommerce store. Product data is sample data; the cart and wishlist are stored locally in the browser. It does not provide a backend, server-side inventory management or real payment processing. The SonarQube workflow is present, but a successful analysis is not claimed here.
