@@ -32,7 +32,7 @@ No package installation, database or build step is required.
    ```
 
 2. Open the repository in VS Code.
-3. Open `project js/teetherly.html` using the Live Server extension.
+3. Open `index.html` using the Live Server extension.
 
 Alternatively, if Python 3 is installed, run:
 
@@ -40,39 +40,39 @@ Alternatively, if Python 3 is installed, run:
 python -m http.server 8000
 ```
 
-Then visit [http://localhost:8000/project%20js/teetherly.html](http://localhost:8000/project%20js/teetherly.html). Internet access is needed for the Bootstrap CDN dependencies and any external assets.
+Then visit [http://localhost:8000/](http://localhost:8000/). Internet access is needed for the Bootstrap CDN dependencies and any external assets.
 
 ## Project structure
 
 ```text
 teetherly-ecommerce-frontend/
+├── index.html              # Home page
+├── pages/                  # Shop, product, cart, wishlist, checkout and information pages
+├── assets/
+│   ├── css/                # Custom styles
+│   ├── js/                 # Product data and application scripts
+│   └── images/             # Local image assets
 ├── .github/workflows/sonarqube.yml
 ├── sonar-project.properties
-├── README.md
-└── project js/
-    ├── teetherly.html       # Home page
-    ├── shop.html            # Product catalog
-    ├── singleproduct.html   # Product details
-    ├── cart.html
-    ├── wishlist.html
-    ├── checkout.html
-    ├── about.html
-    ├── contactUs.html
-    ├── privacy.html
-    ├── terms.html
-    ├── main.css             # Custom styles
-    ├── data.js              # Sample product data
-    ├── main.js
-    ├── homeprod.js
-    ├── forprod.js
-    ├── filter_sortby.js
-    ├── search.js
-    ├── cart.js
-    ├── updatecart.js
-    ├── wishlist.js
-    ├── checkout.js
-    └── ...                  # Additional scripts and image assets
+└── README.md
 ```
+
+All application pages are linked using paths relative to the project or its script directory. This lets the site run from a local server or a repository subdirectory. If you previously ran the old folder layout and see missing cart images, clear the old `cart` and `wishlist` entries in browser local storage and add products again.
+
+## Browser tests
+
+Run the smoke test locally from the repository root:
+
+```bash
+npm install --no-save --package-lock=false playwright@1.51.1
+npx playwright install chromium
+```
+
+Start the local HTTP server as described above, then run `node tests/browser-smoke.mjs` in a separate terminal. GitHub Actions also runs this test automatically.
+
+## Static hosting
+
+The root `index.html` and project-relative asset URLs support GitHub Pages. Enable **Settings → Pages → Deploy from a branch → main → / (root)** to publish this academic demonstration. No backend, contact submission, or payment processing is provided.
 
 ## Scope and limitations
 
@@ -81,7 +81,7 @@ This is an educational frontend prototype, not the live Teetherly WooCommerce st
 ## Future improvements
 
 - Consolidate repeated JavaScript logic into reusable modules.
-- Improve the project folder structure and naming conventions.
+- Improve the naming conventions of individual image assets.
 - Review accessibility, responsive behavior and image usage rights.
 - Add automated tests and a public demo using appropriately licensed assets.
 

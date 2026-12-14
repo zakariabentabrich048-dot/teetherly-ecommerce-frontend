@@ -78,7 +78,7 @@ function displayWishlist(){
                 Your wishlist is empty
             </h3>
 
-            <a href="shop.html" class="btn btn-dark mt-3">
+            <a href="${projectUrl("pages/shop.html")}" class="btn btn-dark mt-3">
                 Continue Shopping
             </a>
 
@@ -191,7 +191,7 @@ function displayWishlist(){
 }
 
 function openWin(id){
-    window.location.href = `singleproduct.html?id=${id}`;
+    window.location.href = `${projectUrl("pages/singleproduct.html")}?id=${id}`;
 }
 
 function updateWishlistBadge(){

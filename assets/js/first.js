@@ -29,7 +29,7 @@ if(scrollBtn){
 let header = `<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
   <div class="container">
 
-    <a class="navbar-brand fw-bold fs-3" href="teetherly.html">Teetherly</a>
+    <a class="navbar-brand fw-bold fs-3" href="${projectUrl("index.html")}">Teetherly</a>
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
       <span class="navbar-toggler-icon"></span>
@@ -40,15 +40,15 @@ let header = `<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top"
       <ul class="navbar-nav mx-auto text-center">
 
         <li class="nav-item">
-          <a class="nav-link fw-semibold" href="teetherly.html">Home</a>
+          <a class="nav-link fw-semibold" href="${projectUrl("index.html")}">Home</a>
         </li>
 
         <li class="nav-item">
-          <a class="nav-link fw-semibold" href="shop.html">Shop</a>
+          <a class="nav-link fw-semibold" href="${projectUrl("pages/shop.html")}">Shop</a>
         </li>
 
         <li class="nav-item">
-          <a class="nav-link fw-semibold" href="about.html">About Us </a>
+          <a class="nav-link fw-semibold" href="${projectUrl("pages/about.html")}">About Us </a>
         </li>
 
         <li class="nav-item dropdown">
@@ -58,17 +58,17 @@ let header = `<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top"
 
       <ul class="dropdown-menu text-center">
         <li>
-          <a class="dropdown-item" href="contactUs.html">Contact Us</a>
+          <a class="dropdown-item" href="${projectUrl("pages/contactUs.html")}">Contact Us</a>
         </li>
                     <li><hr class="dropdown-divider"></li>
 
         <li>
-          <a class="dropdown-item" href="/privacy.html">Privacy Policy</a>
+          <a class="dropdown-item" href="${projectUrl("pages/privacy.html")}">Privacy Policy</a>
         </li>
                     <li><hr class="dropdown-divider"></li>
 
         <li>
-          <a class="dropdown-item" href="/terms.html">Terms & Policy</a>
+          <a class="dropdown-item" href="${projectUrl("pages/terms.html")}">Terms & Policy</a>
         </li>
       </ul>
     </li>
@@ -90,7 +90,7 @@ let header = `<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top"
           </ul>  
           
 
-        <a href="wishlist.html" class="text-dark fs-5 position-relative">
+        <a href="${projectUrl("pages/wishlist.html")}" class="text-dark fs-5 position-relative">
           <i class="bi bi-heart"></i>
   <span id="wishlistBadge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary">
 
@@ -100,7 +100,7 @@ let header = `<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top"
 
         </a>
 
-        <a href="cart.html" class="text-dark fs-5 position-relative">
+        <a href="${projectUrl("pages/cart.html")}" class="text-dark fs-5 position-relative">
 
           <i class="bi bi-cart"></i>
 
@@ -137,15 +137,15 @@ let footer = `<footer class="bg-dark text-white pt-5 pb-3" id="mainfooter">
         <ul class="list-unstyled">
 
           <li>
-            <a href="teetherly.html" class="text-light">Home</a>
+            <a href="${projectUrl("index.html")}" class="text-light">Home</a>
           </li>
 
           <li>
-            <a href="shop.html" class="text-light">Shop</a>
+            <a href="${projectUrl("pages/shop.html")}" class="text-light">Shop</a>
           </li>
 
           <li>
-            <a href="about.html" class="text-light">About</a>
+            <a href="${projectUrl("pages/about.html")}" class="text-light">About</a>
           </li>
 
         </ul>
@@ -157,15 +157,15 @@ let footer = `<footer class="bg-dark text-white pt-5 pb-3" id="mainfooter">
         <ul class="list-unstyled">
 
           <li>
-            <a href="/cantactus.html" class="text-light">Contact Us</a>
+            <a href="${projectUrl("pages/contactUs.html")}" class="text-light">Contact Us</a>
           </li>
 
           <li>
-            <a href="/privacy.html" class="text-light">Privacy Policy</a>
+            <a href="${projectUrl("pages/privacy.html")}" class="text-light">Privacy Policy</a>
           </li>
 
           <li>
-            <a href="/terms.html" class="text-light">Terms & Conditions</a>
+            <a href="${projectUrl("pages/terms.html")}" class="text-light">Terms & Conditions</a>
           </li>
 
         </ul>

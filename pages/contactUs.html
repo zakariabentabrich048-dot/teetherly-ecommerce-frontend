@@ -7,7 +7,7 @@
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-<link rel="stylesheet" href="main.css">
+<link rel="stylesheet" href="../assets/css/main.css">
 
 </head>
 <body>
@@ -31,7 +31,8 @@
 
       <div class="col-lg-7 mb-4 mb-lg-0">
         <div class="card shadow border-0 p-4">
-          <form action="/submit-contact" method="POST">
+          <p class="alert alert-info small">Academic demo — use fictional information only. Messages are not sent.</p>
+          <form onsubmit="event.preventDefault(); alert('Demo contact form: no message was sent.');">
             <div class="mb-3">
               <label for="fullName" class="form-label">Full Name</label>
               <input type="text" class="form-control" id="fullName" name="fullName" required>
@@ -83,11 +84,11 @@
 
 <div id="footer"></div>
 
-<script src="data.js"></script>
-<script src="search.js"></script>
-<script src="updatecart.js"></script>
-<script src="wishlist.js"></script>
-<script src="main.js"></script>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/updatecart.js"></script>
+<script src="../assets/js/wishlist.js"></script>
+<script src="../assets/js/main.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
