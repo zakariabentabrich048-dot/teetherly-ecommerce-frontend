@@ -302,7 +302,7 @@ function updateCartBadge(){
 }
 
 updateCartBadge();
-displayRelatedProducts();
+if (page) { displayRelatedProducts(); }
 
 function displayRelatedProducts(){
     let related = data.filter(function(prod){

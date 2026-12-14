@@ -30,7 +30,8 @@
         <div class="card shadow border-0 p-4">
           <h4 class="fw-bold mb-3">Billing Details</h4>
 
-          <form id="checkoutForm">
+          <p class="alert alert-info small">Academic demo — use fictional information only. No order or payment will be submitted.</p>
+          <form id="checkoutForm" onsubmit="event.preventDefault(); alert('Demo checkout: no order or payment was submitted.');">
 
             <div class="row">
               <div class="col-md-6 mb-3">
@@ -139,7 +140,6 @@
 
 
 <script src="../assets/js/data.js"></script>
-<script src="../assets/js/cart.js"></script>
 <script src="../assets/js/updatecart.js"></script>
 
 

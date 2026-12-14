@@ -55,7 +55,7 @@ data.forEach(function(home,i){
                     <div class="mt-auto d-grid gap-2">
 
                         <button class="btn btn-dark"
-                        onclick="addToCart(${home.id})">
+                        onclick="event.stopPropagation(); addToCart(${home.id})">
                         <i class="bi bi-cart-plus"></i> 
                     Add To Cart </button>
 

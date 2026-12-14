@@ -207,8 +207,12 @@ let footer = `<footer class="bg-dark text-white pt-5 pb-3" id="mainfooter">
 
   </div>
 </footer>`;
-document.getElementById("header").innerHTML = header;
-document.getElementById("footer").innerHTML = footer;
+if (document.getElementById("header")) {
+    document.getElementById("header").innerHTML = header;
+}
+if (document.getElementById("footer")) {
+    document.getElementById("footer").innerHTML = footer;
+}
 
 function afficher(list){
   let txt = "";
@@ -271,7 +275,7 @@ function afficher(list){
                     <div class="mt-auto d-grid gap-2">
 
                         <button class="btn btn-dark"
-                        onclick="addToCart(${prod.id})">
+                        onclick="event.stopPropagation(); addToCart(${prod.id})">
                         <i class="bi bi-cart-plus"></i> 
                     Add To Cart </button>
 
