@@ -2,6 +2,14 @@
 
 A multi-page e-commerce frontend for baby products, developed as a first-year academic web development project (2025–2026). The project demonstrates vanilla JavaScript, DOM manipulation, client-side state management and Bootstrap-based interface design.
 
+## Live demo
+
+[Explore the live e-commerce frontend](https://zakariabentabrich048-dot.github.io/teetherly-ecommerce-frontend/)
+
+[![Frontend smoke test](https://github.com/zakariabentabrich048-dot/teetherly-ecommerce-frontend/actions/workflows/frontend-smoke.yml/badge.svg?branch=main)](https://github.com/zakariabentabrich048-dot/teetherly-ecommerce-frontend/actions/workflows/frontend-smoke.yml)
+
+This is an academic demonstration; no real orders or payments are processed.
+
 ## Technologies
 
 - HTML5 and CSS3
@@ -72,7 +80,7 @@ Start the local HTTP server as described above, then run `node tests/browser-smo
 
 ## Static hosting
 
-The root `index.html` and project-relative asset URLs support GitHub Pages. Enable **Settings → Pages → Deploy from a branch → main → / (root)** to publish this academic demonstration. No backend, contact submission, or payment processing is provided.
+The root `index.html` and project-relative asset URLs support GitHub Pages. The project is published from the `main` branch (root) using GitHub Pages. No backend, contact submission, or payment processing is provided.
 
 ## Scope and limitations
 
@@ -83,7 +91,7 @@ This is an educational frontend prototype, not the live Teetherly WooCommerce st
 - Consolidate repeated JavaScript logic into reusable modules.
 - Improve the naming conventions of individual image assets.
 - Review accessibility, responsive behavior and image usage rights.
-- Add automated tests and a public demo using appropriately licensed assets.
+- Expand automated test coverage and review assets used in the public demo.
 
 ## Author
 
