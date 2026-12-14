@@ -1,3 +1,6 @@
+const projectRoot = new URL("../../", document.currentScript.src);
+const projectUrl = path => new URL(path, projectRoot).href;
+
 let data = [
 
 {
@@ -12,7 +15,7 @@ let data = [
     reviews: 124,
     shortDescription: "Soft silicone teether designed to soothe baby gums safely and comfortably.",
     longDescription: "Made from premium food-grade silicone, this teether is designed to help babies during the teething phase. Its soft texture reduces gum irritation while its ergonomic shape makes it easy for babies to hold. BPA-free, safe, and easy to clean.",
-    urlImage: "1614571611631.jpg"
+    urlImage: projectUrl("assets/images/1614571611631.jpg")
 },
 
 {
@@ -27,7 +30,7 @@ let data = [
     reviews: 98,
     shortDescription: "Baby-safe silicone teether with textured surface for calming sore gums.",
     longDescription: "This silicone teether features multiple textures that gently massage baby's gums. It is designed for early teething stages and helps reduce discomfort while promoting sensory development.",
-    urlImage: "product 2.webp"
+    urlImage: projectUrl("assets/images/product 2.webp")
 },
 
 {
@@ -42,7 +45,7 @@ let data = [
     reviews: 210,
     shortDescription: "Cooling gel teether that provides instant soothing relief during teething.",
     longDescription: "Filled with safe cooling gel, this teether can be refrigerated to provide extra relief for inflamed gums. Perfect for babies experiencing strong teething pain.",
-    urlImage: "il_570xN.3676167206_h95u.avif"
+    urlImage: projectUrl("assets/images/il_570xN.3676167206_h95u.avif")
 },
 
 {
@@ -57,7 +60,7 @@ let data = [
     reviews: 76,
     shortDescription: "Natural wooden teether ring made from eco-friendly polished wood.",
     longDescription: "Crafted from 100% natural beech wood, this teether is chemical-free and safe for babies. It helps develop grip strength and provides a natural chewing experience.",
-    urlImage: "wooding ring.webp"
+    urlImage: projectUrl("assets/images/wooding ring.webp")
 },
 
 {
@@ -72,7 +75,7 @@ let data = [
     reviews: 134,
     shortDescription: "Waterproof baby bib set perfect for feeding and teething moments.",
     longDescription: "This set includes multiple waterproof bibs designed to protect baby clothes during feeding and teething. Soft, adjustable, and easy to wash.",
-    urlImage: "SakuraCushyBib-05.webp"
+    urlImage: projectUrl("assets/images/SakuraCushyBib-05.webp")
 },
 
 {
@@ -103,7 +106,7 @@ let data = [
     reviews: 88,
     shortDescription: "Stylish pacifier clip set to keep baby pacifiers clean and secure.",
     longDescription: "This pacifier clip set prevents pacifiers from falling or getting lost. Made with safe materials and strong clips, it is both functional and stylish.",
-    urlImage: "Pacifier Clip Set image.webp"
+    urlImage: projectUrl("assets/images/Pacifier Clip Set image.webp")
 },
 
 {
@@ -118,7 +121,7 @@ let data = [
     reviews: 102,
     shortDescription: "Wearable silicone teething bracelet for soothing baby gums.",
     longDescription: "A wearable teether designed for mothers to use while holding baby. Soft silicone beads provide relief while keeping baby engaged.",
-    urlImage: "Silicone Teething Bracelet.webp"
+    urlImage: projectUrl("assets/images/Silicone Teething Bracelet.webp")
 },
 
 {
@@ -133,7 +136,7 @@ let data = [
     reviews: 59,
     shortDescription: "Eco-friendly wooden rattle toy for sensory development.",
     longDescription: "This handmade wooden rattle helps develop baby's hearing and motor skills. Safe, natural, and designed for early development.",
-    urlImage: "Organic Wooden Rattle set.jpg"
+    urlImage: projectUrl("assets/images/Organic Wooden Rattle set.jpg")
 }
 
 ];

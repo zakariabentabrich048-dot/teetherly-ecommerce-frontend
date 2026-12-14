@@ -81,7 +81,7 @@ document.getElementById("Homeprod").innerHTML = Homeprod;
 
 function openWin(id){
 
-    window.location.href = `singleproduct.html?id=${id}`;
+    window.location.href = `${projectUrl("pages/singleproduct.html")}?id=${id}`;
 
 }
 

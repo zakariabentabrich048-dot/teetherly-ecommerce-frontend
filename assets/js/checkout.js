@@ -1,7 +1,7 @@
 let header = `<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
   <div class="container">
 
-    <a class="navbar-brand fw-bold fs-3" href="teetherly.html">Teetherly</a>
+    <a class="navbar-brand fw-bold fs-3" href="${projectUrl("index.html")}">Teetherly</a>
 
 
   </div>

@@ -89,5 +89,5 @@ function buyNow(id) {
     let currentQty = (typeof quantity !== 'undefined') ? quantity : 1;   
     addToCart(id, currentQty);
 
-    window.location.href = "checkout.html";
+    window.location.href = projectUrl("pages/checkout.html");
 }
